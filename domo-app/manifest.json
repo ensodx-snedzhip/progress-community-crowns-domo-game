@@ -1,0 +1,10 @@
+{
+  "name": "Crowns",
+  "version": "0.0.1",
+  "size": { "width": 2, "height": 2 },
+  "fullpage": true,
+  "datasetsMapping": [],
+  "collections": [
+    { "name": "crowns_scores", "syncEnabled": false }
+  ]
+}

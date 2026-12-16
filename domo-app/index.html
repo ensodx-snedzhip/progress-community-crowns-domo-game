@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="crowns-app">
+  <header class="cr-head">
+    <div class="cr-title">Crowns <span class="cr-by">by Enso DX</span></div>
+    <div class="cr-right"><button class="cr-trophy" title="Leaderboard" aria-label="Leaderboard">🏆</button><div class="cr-timer">0:00</div></div>
+  </header>
+  <div class="cr-controls">
+    <select class="cr-mode" aria-label="Mode">
+      <option value="daily">Daily puzzle</option>
+      <option value="random">Random puzzle</option>
+    </select>
+    <select class="cr-size" aria-label="Board size">
+      <option value="6">6 × 6</option>
+      <option value="7">7 × 7</option>
+      <option value="8" selected>8 × 8</option>
+      <option value="9">9 × 9</option>
+    </select>
+  </div>
+  <div class="cr-board-wrap"><div class="cr-board"></div>
+    <div class="cr-start" hidden>
+      <div class="cr-start-box">
+        <div class="cr-start-title"></div>
+        <button class="cr-btn cr-primary cr-go">▶ Start</button>
+        <p>The timer starts when you press Start.</p>
+      </div>
+    </div>
+    <section class="cr-lb" hidden>
+      <div class="cr-lb-head"><b>Leaderboard</b><button class="cr-lb-close" aria-label="Close">×</button></div>
+      <div class="cr-tabs"><button class="cr-tab on" data-tab="today">Today</button><button class="cr-tab" data-tab="all">All-time</button></div>
+      <div class="cr-lb-sub"></div>
+      <ol class="cr-lb-list"></ol>
+      <div class="cr-lb-me"></div>
+      <div class="cr-lb-note"></div>
+    </section>
+  </div>
+  <p class="cr-msg"></p>
+  <div class="cr-actions">
+    <button class="cr-btn cr-clear">Clear</button>
+    <button class="cr-btn cr-hint">💡 Hint</button>
+    <button class="cr-btn cr-primary cr-new">New game</button>
+  </div>
+  <p class="cr-help">Tap once for <b>×</b>, twice for a crown. Drag to mark many × at once.</p>
+</div>
+  <!-- domo.js optional utils (for datasets/leaderboard later) -->
+  <script src="https://unpkg.com/ryuu.js@4.6.0/dist/domo.js" integrity="sha384-YYsd9wQ+wDlUWhvpfGdptxmNYIqBC+52oJtWgPKJadbs3sSFTY/+ZotPbEHTTRWz" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+</body>
+</html>
