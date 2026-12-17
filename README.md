@@ -14,7 +14,7 @@ The repository also contains a standalone version that runs in any browser, and 
 
 ![Crowns game board with hint marks](docs/screenshot.png)
 
-> Community challenge entry by Enso DX, built on the Domo Community instance. Not an official Progress Software or Domo product.
+> Community challenge entry by Sabrie Nedzhip, built on the Domo Community instance. Not an official Progress Software or Domo product.
 
 ## Built with AI
 
