@@ -2,9 +2,9 @@
 
 A daily logic puzzle built as a **Domo custom app**, made as an entry for a **Progress community challenge** and built entirely with AI. Place one crown in every row, every column and every coloured region. Crowns may never touch, not even diagonally.
 
-▶️ **Watch the 1-minute demo:** https://youtu.be/el6zFs7vpQ4
+▶️ **Watch the 1-minute demo:** https://youtu.be/AclJCJXrgJQ
 
-[![Crowns demo video](https://img.youtube.com/vi/el6zFs7vpQ4/hqdefault.jpg)](https://youtu.be/el6zFs7vpQ4)
+[![Crowns demo video](https://img.youtube.com/vi/el6zFs7vpQ4/hqdefault.jpg)](https://youtu.be/AclJCJXrgJQ)
 
 The challenge was a chance to show what Domo, now part of Progress, can do beyond dashboards. So instead of another report, this entry is a game the whole community can play together. It runs as a full-page card inside Domo, written in the browser-based Pro-code Editor with plain HTML, CSS and JavaScript. Every player's finish time is stored in Domo's own database (AppDB), so the leaderboard lives next to your other data and can feed regular Domo charts.
 
